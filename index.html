@@ -1,120 +1,956 @@
-<!DOCTYPE html PUBLIC "-//W3C//DTD HTML 4.01//EN" "http://www.w3.org/TR/html4/strict.dtd">
-<html>
+
+<!DOCTYPE html>
+<html lang="en">
 <head>
-  <meta http-equiv="Content-Type" content="text/html; charset=utf-8">
-  <meta http-equiv="Content-Style-Type" content="text/css">
-  <title></title>
-  <meta name="Description" content="Terms of Service for Islamistan, an ad-supported Islamic information and worship utility application.">
-  <meta name="Generator" content="Cocoa HTML Writer">
-  <meta name="CocoaVersion" content="2575.7">
-  <style type="text/css">
-    body {background-color: #f1f6f2}
-    p.p1 {margin: 0.0px 0.0px 8.0px 0.0px; text-align: center; font: 16.0px Arial; color: #deeee4; -webkit-text-stroke: #deeee4}
-    p.p3 {margin: 0.0px 12.5px 0.0px 12.5px; text-align: center; text-indent: -12.5px; font: 16.0px Arial; color: #deeee4; -webkit-text-stroke: #deeee4}
-    p.p4 {margin: 0.0px 0.0px 10.0px 0.0px; font: 16.0px Arial; color: #1b2520; -webkit-text-stroke: #1b2520}
-    p.p5 {margin: 0.0px 0.0px 0.0px 0.0px; font: 14.0px Arial; color: #36453b; -webkit-text-stroke: #36453b; background-color: #eef5f0}
-    p.p7 {margin: 0.0px 0.0px 10.0px 0.0px; font: 16.0px Arial; color: #873a12; -webkit-text-stroke: #873a12}
-    p.p9 {margin: 0.0px 0.0px 0.0px 0.0px; text-align: center; font: 13.0px Arial; color: #526058; -webkit-text-stroke: #526058}
-    li.li8 {margin: 0.0px 0.0px 6.0px 0.0px; font: 16.0px Arial; color: #1b2520; -webkit-text-stroke: #1b2520}
-    span.s1 {font-kerning: none}
-    span.s2 {font-kerning: none; background-color: #ffffff}
-    span.s3 {font-kerning: none; background-color: #eef5f0}
-    span.s4 {font-kerning: none; color: #1b2520; background-color: #eef5f0; -webkit-text-stroke: 0px #1b2520}
-    span.s5 {background-color: #ffffff; -webkit-text-stroke: 0px #000000}
-    ul.ul1 {list-style-type: disc}
-  </style>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="theme-color" content="#0b241b">
+<meta name="description" content="Official Terms of Service for Islamistan Islamic App.">
+<title>Terms of Service | Islamistan</title>
+
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:wght@500;600;700&display=swap" rel="stylesheet">
+
+<style>
+:root {
+  --green: #103c2d;
+  --dark: #091e17;
+  --gold: #c9a65b;
+  --gold-light: #e6d3a3;
+  --bg: #f7f8f5;
+  --white: #ffffff;
+  --text: #35443c;
+  --muted: #77847c;
+  --border: #e8ece7;
+  --shadow: 0 12px 40px rgba(15, 49, 36, .06);
+}
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  font-family: 'DM Sans', sans-serif;
+  background: var(--bg);
+  color: var(--text);
+  line-height: 1.8;
+}
+
+/* Header */
+
+.hero {
+  background:
+    radial-gradient(circle at 85% 20%, rgba(201,166,91,.16), transparent 28%),
+    radial-gradient(circle at 10% 90%, rgba(201,166,91,.10), transparent 30%),
+    linear-gradient(135deg, #091e17, #164b37);
+  color: white;
+  padding: 65px 20px 75px;
+  text-align: center;
+  position: relative;
+  overflow: hidden;
+}
+
+.hero::before {
+  content: "۞";
+  position: absolute;
+  font-size: 270px;
+  color: rgba(255,255,255,.035);
+  right: -35px;
+  top: -95px;
+}
+
+.hero-content {
+  position: relative;
+  z-index: 1;
+  max-width: 800px;
+  margin: auto;
+}
+
+.brand {
+  display: inline-flex;
+  align-items: center;
+  gap: 10px;
+  margin-bottom: 25px;
+  color: var(--gold-light);
+  font-size: 14px;
+  font-weight: 700;
+  letter-spacing: 3px;
+}
+
+.brand-symbol {
+  font-size: 25px;
+  color: var(--gold);
+}
+
+.hero h1 {
+  font-family: 'Playfair Display', serif;
+  font-size: clamp(38px, 6vw, 58px);
+  font-weight: 600;
+  line-height: 1.2;
+  margin-bottom: 18px;
+}
+
+.hero-description {
+  max-width: 610px;
+  margin: auto;
+  color: #d2dfd6;
+  font-size: 16px;
+}
+
+.hero-line {
+  width: 65px;
+  height: 3px;
+  background: var(--gold);
+  margin: 27px auto 0;
+  border-radius: 5px;
+}
+
+/* Main Layout */
+
+.container {
+  max-width: 1080px;
+  margin: -35px auto 70px;
+  padding: 0 20px;
+  position: relative;
+  z-index: 2;
+}
+
+.document {
+  background: var(--white);
+  border: 1px solid var(--border);
+  border-radius: 16px;
+  box-shadow: var(--shadow);
+  padding: 55px 65px;
+}
+
+.document-meta {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 15px;
+  padding-bottom: 27px;
+  border-bottom: 1px solid var(--border);
+  margin-bottom: 32px;
+}
+
+.meta-label {
+  color: var(--muted);
+  font-size: 13px;
+}
+
+.meta-value {
+  color: var(--green);
+  font-size: 14px;
+  font-weight: 700;
+}
+
+.status {
+  background: #edf5ef;
+  color: #276344;
+  padding: 7px 14px;
+  border-radius: 30px;
+  font-size: 12px;
+  font-weight: 700;
+}
+
+/* Introduction */
+
+.intro {
+  background: linear-gradient(135deg, #f1f6f1, #faf8f1);
+  border-left: 4px solid var(--gold);
+  border-radius: 8px;
+  padding: 23px 25px;
+  margin-bottom: 38px;
+  font-size: 15px;
+}
+
+/* Sections */
+
+section {
+  margin-bottom: 36px;
+}
+
+.section-heading {
+  display: flex;
+  align-items: flex-start;
+  gap: 15px;
+  margin-bottom: 15px;
+}
+
+.section-number {
+  min-width: 36px;
+  height: 36px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  border-radius: 9px;
+  background: #edf4ef;
+  color: var(--green);
+  font-weight: 700;
+  font-size: 13px;
+}
+
+h2 {
+  font-family: 'Playfair Display', serif;
+  color: var(--green);
+  font-size: 23px;
+  font-weight: 600;
+  line-height: 1.45;
+}
+
+section p {
+  margin: 10px 0;
+  font-size: 14.5px;
+  color: #59665e;
+}
+
+ul {
+  padding-left: 24px;
+  margin: 13px 0;
+}
+
+li {
+  margin-bottom: 9px;
+  padding-left: 4px;
+  color: #59665e;
+  font-size: 14px;
+}
+
+li::marker {
+  color: var(--gold);
+}
+
+strong {
+  color: #284a39;
+}
+
+/* Information Card */
+
+.info-card {
+  padding: 20px;
+  background: #f8faf8;
+  border: 1px solid var(--border);
+  border-radius: 10px;
+  margin: 18px 0;
+}
+
+.info-card h3 {
+  color: var(--green);
+  font-size: 14px;
+  margin-bottom: 5px;
+}
+
+.info-card p {
+  margin: 0;
+  font-size: 14px;
+}
+
+.info-card a {
+  color: var(--green);
+  font-weight: 700;
+  text-decoration: none;
+  overflow-wrap: anywhere;
+}
+
+/* Contact */
+
+.contact-box {
+  background: var(--dark);
+  color: white;
+  border-radius: 12px;
+  padding: 30px;
+  margin-top: 15px;
+}
+
+.contact-box h3 {
+  font-family: 'Playfair Display', serif;
+  font-size: 23px;
+  color: var(--gold-light);
+  margin-bottom: 12px;
+}
+
+.contact-box p {
+  color: #d1ddd5;
+}
+
+.contact-box a {
+  color: var(--gold-light);
+  text-decoration: none;
+}
+
+/* Footer */
+
+footer {
+  text-align: center;
+  padding: 35px 20px;
+  border-top: 1px solid var(--border);
+  color: var(--muted);
+  font-size: 13px;
+}
+
+.footer-brand {
+  color: var(--green);
+  font-weight: 700;
+  letter-spacing: 2px;
+  margin-bottom: 8px;
+}
+
+.footer-symbol {
+  color: var(--gold);
+  font-size: 20px;
+  margin-bottom: 8px;
+}
+
+/* Responsive */
+
+@media (max-width: 700px) {
+  .hero {
+    padding: 50px 20px 65px;
+  }
+
+  .document {
+    padding: 28px 21px;
+  }
+
+  .container {
+    padding: 0 12px;
+  }
+
+  .document-meta {
+    align-items: flex-start;
+  }
+
+  h2 {
+    font-size: 20px;
+  }
+
+  .intro {
+    padding: 18px;
+  }
+
+  .contact-box {
+    padding: 23px;
+  }
+}
+</style>
 </head>
+
 <body>
-<p class="p1"><span class="s1"><b>اسلامستان · ISLAMISTAN</b></span></p>
-<h1 style="margin: 0.0px 0.0px 0.0px 0.0px; text-align: center; font: 40.0px Arial; color: #ffffff; -webkit-text-stroke: #ffffff"><span class="s1"><b>Terms of Service</b></span></h1>
-<p class="p3"><span class="s1">Terms governing access to and use of the Islamistan mobile application.</span></p>
-<p class="p4"><span class="s2"><b>Effective date:</b> December 14, 2026</span></p>
-<p class="p5"><span class="s1"><b>Before publishing:</b> Replace every highlighted placeholder in the Developer / Trader Information section with the exact, current information that matches your verified Google Play Console and legal details. Do not publish this page with placeholders.</span></p>
-<h2 style="margin: 0.0px 0.0px 8.0px 0.0px; font: 21.0px Arial; color: #103d2a; -webkit-text-stroke: #103d2a"><span class="s2"><b>1. Developer and Trader Information</b><b></b></span></h2>
-<p class="p4"><span class="s3"><b>Application:</b> Islamistan (اسلامستان)</span></p>
-<p class="p7"><span class="s4"><b>Developer / Trader legal name:</b> </span><span class="s3"><b>[ENTER VERIFIED LEGAL NAME OR REGISTERED BUSINESS NAME]</b><b></b></span></p>
-<p class="p7"><span class="s4"><b>Trading / business name (if different):</b> </span><span class="s3"><b>[ENTER BUSINESS NAME OR WRITE “NOT APPLICABLE”]</b><b></b></span></p>
-<p class="p7"><span class="s4"><b>Business / contact address:</b> </span><span class="s3"><b>[ENTER ADDRESS AS REQUIRED FOR YOUR TRADER DECLARATION]</b><b></b></span></p>
-<p class="p7"><span class="s4"><b>Public contact telephone:</b> </span><span class="s3"><b>[ENTER VERIFIED PUBLIC PHONE NUMBER]</b><b></b></span></p>
-<p class="p7"><span class="s4"><b>Contact email:</b> </span><span class="s3"><b>[ENTER ACTIVE SUPPORT EMAIL ADDRESS]</b><b></b></span></p>
-<p class="p4"><span class="s2">The information above identifies the person or entity responsible for operating the App. It must be kept accurate and updated when it changes. Where Google Play requires trader contact details to be displayed, the developer must separately submit and verify the required information in Play Console.</span></p>
-<h2 style="margin: 0.0px 0.0px 8.0px 0.0px; font: 21.0px Arial; color: #103d2a; -webkit-text-stroke: #103d2a"><span class="s2"><b>2. Acceptance and Scope</b><b></b></span></h2>
-<p class="p4"><span class="s2">These Terms of Service (“Terms”) govern your access to and use of Islamistan (“App”, “we”, “us” or “our”). By installing, accessing or using the App, you agree to these Terms. If you do not agree, do not use the App.</span></p>
-<p class="p4"><span class="s2">These Terms apply alongside our Privacy Policy and any applicable third-party terms. If a mandatory consumer protection law gives you rights that cannot be excluded, nothing in these Terms limits those rights.</span></p>
-<h2 style="margin: 0.0px 0.0px 8.0px 0.0px; font: 21.0px Arial; color: #103d2a; -webkit-text-stroke: #103d2a"><span class="s2"><b>3. Nature and Purpose of the App</b><b></b></span></h2>
-<p class="p4"><span class="s2">Islamistan is an Islamic information, educational and worship-utility application. It is made available to users interested in Islamic content and tools, including resources associated with both the Sunni School of Thought and the Shia School of Thought. The App is supported in part by advertising and may be operated for commercial purposes.</span></p>
-<p class="p4"><span class="s2">The App is not a religious authority, mosque, publisher, government service, financial service or substitute for advice from a qualified scholar or other appropriately qualified professional.</span></p>
-<h2 style="margin: 0.0px 0.0px 8.0px 0.0px; font: 21.0px Arial; color: #103d2a; -webkit-text-stroke: #103d2a"><span class="s2"><b>4. App Features and Content</b><b></b></span></h2>
-<p class="p4"><span class="s2">Depending on the version, settings, region and availability, the App may provide:</span></p>
-<ul class="ul1">
-  <li class="li8"><span class="s5"><b></b></span><span class="s2"><b>Home screen:</b> current date, local device time, day information and Islamic/Hijri date.</span></li>
-  <li class="li8"><span class="s5"><b></b></span><span class="s2"><b>Quran:</b> Quran reading and Quran audio playback features.</span></li>
-  <li class="li8"><span class="s5"><b></b></span><span class="s2"><b>Prayer timings:</b> daily prayer schedules and related information.</span></li>
-  <li class="li8"><span class="s5"><b></b></span><span class="s2"><b>Qibla:</b> a tool to help determine the direction of the Qibla.</span></li>
-  <li class="li8"><span class="s5"><b></b></span><span class="s2"><b>Hijri calendar and Islamic months:</b> Islamic date and month information.</span></li>
-  <li class="li8"><span class="s5"><b></b></span><span class="s2"><b>Tasbeeh counter:</b> a digital counter for personal remembrance and recitation.</span></li>
-  <li class="li8"><span class="s5"><b></b></span><span class="s2"><b>Islamic resources:</b> Names of Allah, Books Corner, Qaida books, Ziyarat, Duas, Tasbeeh Fatima, Hadith books and names of the Imams.</span></li>
-  <li class="li8"><span class="s5"><b></b></span><span class="s2"><b>School-of-thought collections:</b> selected resources and books associated with Sunni and Shia traditions.</span></li>
-</ul>
-<p class="p4"><span class="s2">Features and content may be changed, updated, suspended or removed as the App develops. Some features may require an internet connection, device permissions or compatible hardware.</span></p>
-<h2 style="margin: 0.0px 0.0px 8.0px 0.0px; font: 21.0px Arial; color: #103d2a; -webkit-text-stroke: #103d2a"><span class="s2"><b>5. Religious Content and Differences of Interpretation</b><b></b></span></h2>
-<p class="p4"><span class="s2">Islamic beliefs, jurisprudence, interpretations, translations, Hadith grading, prayer conventions and religious practices may differ among schools of thought, scholars, communities and regions. The App may present material from Sunni and Shia sources for information and learning. Inclusion of a resource does not mean that every Muslim, scholar or school endorses it.</span></p>
-<p class="p4"><span class="s2">Users should consider the source and context of each resource and follow the guidance of scholars they trust. For personal religious rulings or important religious decisions, consult a qualified religious authority. We aim to provide useful material but do not guarantee that every item is complete, current, error-free or accepted by all schools of thought.</span></p>
-<h2 style="margin: 0.0px 0.0px 8.0px 0.0px; font: 21.0px Arial; color: #103d2a; -webkit-text-stroke: #103d2a"><span class="s2"><b>6. Quran Text, Translations and Audio</b><b></b></span></h2>
-<p class="p4"><span class="s2">The Quran features may include Arabic text, translations, transliterations, recitations or audio from sources and contributors. Differences may exist between translations, editions, reciters and presentation formats. Audio availability may depend on internet connectivity or third-party hosting. Users should verify important text or recitation details with trusted Quran editions and qualified sources.</span></p>
-<p class="p4"><span class="s2">Unless expressly stated otherwise, third-party Quran translations, recitations and related materials remain subject to the rights and conditions of their respective owners or providers.</span></p>
-<h2 style="margin: 0.0px 0.0px 8.0px 0.0px; font: 21.0px Arial; color: #103d2a; -webkit-text-stroke: #103d2a"><span class="s2"><b>7. Prayer Times, Hijri Dates and Qibla Disclaimer</b><b></b></span></h2>
-<p class="p4"><span class="s2">Prayer timings may be calculated or obtained using location, time zone, calculation method, selected settings or external data. Results can differ from local mosque timetables or religious authority announcements. Hijri dates and the start of Islamic months can differ according to local moon sighting, calendar calculations and regional religious decisions.</span></p>
-<p class="p4"><span class="s2">Qibla results may depend on device location, compass or other sensors, calibration, magnetic interference and device orientation. We do not guarantee that a displayed direction or schedule will be exact in every circumstance. Check important prayer and calendar information with trusted local sources. Do not rely exclusively on the App for time-critical religious observances.</span></p>
-<h2 style="margin: 0.0px 0.0px 8.0px 0.0px; font: 21.0px Arial; color: #103d2a; -webkit-text-stroke: #103d2a"><span class="s2"><b>8. Location Permission and Device Features</b><b></b></span></h2>
-<p class="p4"><span class="s2">The App may request access to your device location to support location-dependent features such as prayer timings and Qibla direction. Location access is subject to your device permission settings. If you deny or revoke permission, some features may be unavailable, limited or less accurate. Where supported, you may be able to enter or adjust location-related settings manually.</span></p>
-<p class="p4"><span class="s2">Qibla functionality may also use device sensors. Sensor availability, calibration and environmental interference can affect results. You can manage App permissions through your device settings.</span></p>
-<h2 style="margin: 0.0px 0.0px 8.0px 0.0px; font: 21.0px Arial; color: #103d2a; -webkit-text-stroke: #103d2a"><span class="s2"><b>9. Internet Connectivity and Data Charges</b><b></b></span></h2>
-<p class="p4"><span class="s2">The App may use an internet connection to retrieve or update content, prayer-related information, books or other resources, play online audio, communicate with service providers and display advertisements. Certain features may not work when offline or when a third-party service is unavailable. Your mobile network or internet provider may charge data or roaming fees, which are your responsibility.</span></p>
-<h2 style="margin: 0.0px 0.0px 8.0px 0.0px; font: 21.0px Arial; color: #103d2a; -webkit-text-stroke: #103d2a"><span class="s2"><b>10. Advertising, Google AdMob and Commercial Disclosure</b><b></b></span></h2>
-<p class="p4"><span class="s2">The App is supported by advertising and may display ads served by Google AdMob or its advertising partners. Ads may appear in different formats and placements within the App. Advertising providers may use device identifiers, cookies or similar technologies and other permitted information to deliver, measure, limit or personalize ads, subject to applicable law, your choices and the providers' policies.</span></p>
-<p class="p4"><span class="s2">We do not control every advertisement selected or displayed by third-party advertising providers and are not responsible for the products, services, claims, content or websites of advertisers. An advertisement appearing in the App does not constitute our endorsement or recommendation. Any transaction or interaction with an advertiser is between you and that third party.</span></p>
-<p class="p4"><span class="s2">Advertising availability and personalization may vary by region, device settings, consent choices and applicable legal requirements. For information about data handling, advertising choices and permissions, review our Privacy Policy and Google's applicable privacy and advertising disclosures.</span></p>
-<h2 style="margin: 0.0px 0.0px 8.0px 0.0px; font: 21.0px Arial; color: #103d2a; -webkit-text-stroke: #103d2a"><span class="s2"><b>11. Third-Party Services, Content and Links</b><b></b></span></h2>
-<p class="p4"><span class="s2">The App may rely on third-party providers for advertising, online content, audio, data, hosting or other functionality, and may include links to external websites. Third-party services are independently operated and may be subject to separate terms and privacy policies. We do not own or control those services and, to the extent permitted by law, are not responsible for their availability, security, content or practices.</span></p>
-<h2 style="margin: 0.0px 0.0px 8.0px 0.0px; font: 21.0px Arial; color: #103d2a; -webkit-text-stroke: #103d2a"><span class="s2"><b>12. Acceptable Use</b><b></b></span></h2>
-<p class="p4"><span class="s2">You agree to use the App lawfully and respectfully. You must not:</span></p>
-<ul class="ul1">
-  <li class="li8"><span class="s5"></span><span class="s2">Use the App for unlawful, fraudulent, abusive, defamatory or harmful purposes.</span></li>
-  <li class="li8"><span class="s5"></span><span class="s2">Harass, threaten or target people because of their religious beliefs, school of thought or community.</span></li>
-  <li class="li8"><span class="s5"></span><span class="s2">Attempt to disrupt, damage, reverse engineer or interfere with the App, its servers or security, except where applicable law expressly permits such activity.</span></li>
-  <li class="li8"><span class="s5"></span><span class="s2">Copy, modify, publish, sell or redistribute material unless you own it or have the required permission or legal right.</span></li>
-  <li class="li8"><span class="s5"></span><span class="s2">Misrepresent the App, its sources, its developer or any affiliation with a religious institution or third party.</span></li>
-  <li class="li8"><span class="s5"></span><span class="s2">Use the App in a way that infringes the rights of another person or violates applicable law.</span></li>
-</ul>
-<h2 style="margin: 0.0px 0.0px 8.0px 0.0px; font: 21.0px Arial; color: #103d2a; -webkit-text-stroke: #103d2a"><span class="s2"><b>13. Intellectual Property and Copyright</b><b></b></span></h2>
-<p class="p4"><span class="s2">The App's software, original design, branding, name, logos and original content may be protected by intellectual property laws. Rights not expressly granted to you are reserved by their respective owners.</span></p>
-<p class="p4"><span class="s2">Quran translations, recitations, books, Hadith collections, images, audio recordings and other third-party materials may be protected by copyright or other rights and may be subject to separate licences or usage conditions. Their availability in the App does not transfer ownership to us or grant users permission to reproduce, distribute or commercially exploit them. Respect all applicable rights and source-specific terms.</span></p>
-<h2 style="margin: 0.0px 0.0px 8.0px 0.0px; font: 21.0px Arial; color: #103d2a; -webkit-text-stroke: #103d2a"><span class="s2"><b>14. Privacy and Personal Information</b><b></b></span></h2>
-<p class="p4"><span class="s2">Your use of the App is also subject to the Islamistan Privacy Policy. The Privacy Policy should explain the information and permissions used by the App, including location-related functionality, internet-connected features and advertising services such as Google AdMob, as applicable. Please review it before using the App.</span></p>
-<p class="p4"><span class="s2">This Terms page does not replace the Privacy Policy or the disclosures and declarations required in Google Play Console, including the Data safety form. The developer is responsible for ensuring that the Privacy Policy, Data safety declarations, app behaviour, permissions and third-party SDK practices are accurate and consistent.</span></p>
-<h2 style="margin: 0.0px 0.0px 8.0px 0.0px; font: 21.0px Arial; color: #103d2a; -webkit-text-stroke: #103d2a"><span class="s2"><b>15. Availability, Updates and Changes</b><b></b></span></h2>
-<p class="p4"><span class="s2">We may update, modify, suspend or discontinue all or part of the App, including features and content, where reasonably necessary for maintenance, security, legal compliance or product development. We do not guarantee uninterrupted or error-free availability.</span></p>
-<p class="p4"><span class="s2">We may update these Terms from time to time. The revised Terms will be published on this page with a new effective date. Where required by law, we will provide additional notice or obtain consent. Continued use after revised Terms take effect indicates acceptance to the extent permitted by law.</span></p>
-<h2 style="margin: 0.0px 0.0px 8.0px 0.0px; font: 21.0px Arial; color: #103d2a; -webkit-text-stroke: #103d2a"><span class="s2"><b>16. Disclaimer of Warranties</b><b></b></span></h2>
-<p class="p4"><span class="s2">To the maximum extent permitted by applicable law, the App is provided on an “as is” and “as available” basis. We do not warrant that the App or its content will always be accurate, complete, available, secure, uninterrupted or suitable for every user's requirements. This includes prayer schedules, Hijri dates, Qibla readings, translations, audio and third-party materials.</span></p>
-<h2 style="margin: 0.0px 0.0px 8.0px 0.0px; font: 21.0px Arial; color: #103d2a; -webkit-text-stroke: #103d2a"><span class="s2"><b>17. Limitation of Liability</b><b></b></span></h2>
-<p class="p4"><span class="s2">To the maximum extent permitted by applicable law, we will not be liable for indirect, incidental, special or consequential loss, loss of data, interruption, or loss arising from reliance on information or calculations provided by the App, third-party services, network failures or device limitations.</span></p>
-<p class="p4"><span class="s2">Nothing in these Terms excludes or limits liability for fraud, intentional misconduct, death or personal injury caused by negligence, or any other liability that cannot lawfully be excluded or limited. Mandatory consumer rights remain unaffected.</span></p>
-<h2 style="margin: 0.0px 0.0px 8.0px 0.0px; font: 21.0px Arial; color: #103d2a; -webkit-text-stroke: #103d2a"><span class="s2"><b>18. Suspension and Termination</b><b></b></span></h2>
-<p class="p4"><span class="s2">You may stop using the App and uninstall it at any time. We may suspend or restrict access where reasonably necessary to protect the App, users or third parties, address misuse, comply with law or enforce these Terms. Where required by applicable law, we will provide notice and an opportunity to address the issue.</span></p>
-<h2 style="margin: 0.0px 0.0px 8.0px 0.0px; font: 21.0px Arial; color: #103d2a; -webkit-text-stroke: #103d2a"><span class="s2"><b>19. Consumer Rights and Applicable Law</b><b></b></span></h2>
-<p class="p4"><span class="s2">These Terms are governed by the laws applicable to the developer and the user's use of the App, subject to mandatory consumer protection laws. If you are a consumer in the European Economic Area, the United Kingdom or another jurisdiction with mandatory consumer protections, nothing in these Terms is intended to remove rights that local law does not allow a business to waive.</span></p>
-<p class="p4"><span class="s2">Any dispute will be handled by a court or authority with jurisdiction under applicable law. Where mandatory law gives you the right to bring a claim in your country or place of residence, that right is not affected by this section.</span></p>
-<h2 style="margin: 0.0px 0.0px 8.0px 0.0px; font: 21.0px Arial; color: #103d2a; -webkit-text-stroke: #103d2a"><span class="s2"><b>20. Google Play and Trader Status</b><b></b></span></h2>
-<p class="p4"><span class="s2">The developer is responsible for making accurate trader or non-trader declarations in Google Play Console and for keeping account-level and app-level information current. This Terms page is provided as an app terms document; it does not itself submit, verify or determine the developer's trader status. Any trader self-certification, public contact details and other declarations must be completed separately in Play Console and must reflect the developer's actual legal and commercial circumstances.</span></p>
-<p class="p4"><span class="s2">Where the developer declares as a trader, the developer is responsible for providing the information requested by Google Play, including the Terms of Service URL and required public contact information, and for complying with applicable laws when offering the App.</span></p>
-<h2 style="margin: 0.0px 0.0px 8.0px 0.0px; font: 21.0px Arial; color: #103d2a; -webkit-text-stroke: #103d2a"><span class="s2"><b>21. Severability</b><b></b></span></h2>
-<p class="p4"><span class="s2">If any provision of these Terms is found unenforceable or invalid under applicable law, that provision will be limited or removed only to the extent necessary. The remaining provisions will continue to apply.</span></p>
-<h2 style="margin: 0.0px 0.0px 8.0px 0.0px; font: 21.0px Arial; color: #103d2a; -webkit-text-stroke: #103d2a"><span class="s2"><b>22. Contact and Support</b><b></b></span></h2>
-<p class="p4"><span class="s3">For questions, complaints or support requests about Islamistan or these Terms, contact the developer using the verified contact details in Section 1.</span></p>
-<p class="p4"><span class="s3"><b>Application:</b> Islamistan (اسلامستان)</span></p>
-<p class="p7"><span class="s4"><b>Email:</b> </span><span class="s3"><b>zulfiqar.alihunzai05@gmail.com</b><b></b></span></p>
-<p class="p9"><span class="s1">© 2026 Islamistan. All rights reserved.</span></p>
+
+<header class="hero">
+  <div class="hero-content">
+
+    <div class="brand">
+      <span class="brand-symbol">۞</span>
+      ISLAMISTAN
+    </div>
+
+    <h1>Terms of Service</h1>
+
+    <p class="hero-description">
+      Please read these terms carefully before accessing
+      or using the Islamistan application and its services.
+    </p>
+
+    <div class="hero-line"></div>
+
+  </div>
+</header>
+
+<main class="container">
+<article class="document">
+
+  <div class="document-meta">
+    <div>
+      <div class="meta-label">Effective Date</div>
+      <div class="meta-value">December 14, 2026</div>
+    </div>
+
+    <span class="status">Official Terms</span>
+  </div>
+
+  <div class="intro">
+    Welcome to <strong>Islamistan (اسلامستان)</strong>.
+    These Terms of Service explain the conditions governing
+    your access to and use of our application, features,
+    Islamic resources and related services.
+    By installing or using the application, you agree
+    to these Terms.
+  </div>
+
+  <!-- 01 -->
+
+  <section>
+    <div class="section-heading">
+      <span class="section-number">01</span>
+      <h2>Application and Developer Information</h2>
+    </div>
+
+    <div class="info-card">
+      <h3>Application Name</h3>
+      <p>Islamistan (اسلامستان)</p>
+
+      <h3 style="margin-top:15px;">Contact Email</h3>
+      <p>
+        <a href="mailto:zulfiqar.alihunzai05@gmail.com">
+          zulfiqar.alihunzai05@gmail.com
+        </a>
+      </p>
+    </div>
+
+    <p>
+      For application-related inquiries, support requests
+      and questions regarding these Terms, users may
+      contact us through the email address provided above.
+    </p>
+  </section>
+
+  <!-- 02 -->
+
+  <section>
+    <div class="section-heading">
+      <span class="section-number">02</span>
+      <h2>Purpose and Nature of the Application</h2>
+    </div>
+
+    <p>
+      Islamistan is an Islamic information, educational
+      and worship utility application designed to provide
+      users with convenient access to Islamic content
+      and resources.
+    </p>
+
+    <p>
+      The application includes resources associated with
+      both the Sunni School of Thought and the Shia School
+      of Thought. It is intended to support Islamic learning,
+      religious awareness and access to useful
+      worship-related tools.
+    </p>
+
+    <p>
+      Islamistan may be operated for commercial purposes
+      and supported through advertisements, including
+      advertisements provided by Google AdMob.
+    </p>
+  </section>
+
+  <!-- 03 -->
+
+  <section>
+    <div class="section-heading">
+      <span class="section-number">03</span>
+      <h2>Application Features and Services</h2>
+    </div>
+
+    <p>The application may provide the following features:</p>
+
+    <ul>
+      <li>Current date, local time and day information.</li>
+      <li>Islamic / Hijri date and calendar information.</li>
+      <li>Daily prayer timings and prayer-related information.</li>
+      <li>Qibla direction functionality.</li>
+      <li>Quran reading and Quran audio playback.</li>
+      <li>Digital Tasbeeh counter.</li>
+      <li>Islamic months and Hijri calendar.</li>
+      <li>Names of Allah (Asma ul Husna).</li>
+      <li>Islamic Books Corner and Qaida books.</li>
+      <li>Ziyarat and Islamic Duas.</li>
+      <li>Tasbeeh Fatima.</li>
+      <li>Hadith books and Islamic references.</li>
+      <li>Names of the Imams.</li>
+      <li>Selected Sunni and Shia Islamic books and resources.</li>
+    </ul>
+
+    <p>
+      Features may change, be updated, temporarily become
+      unavailable or be discontinued as the application evolves.
+    </p>
+  </section>
+
+  <!-- 04 -->
+
+  <section>
+    <div class="section-heading">
+      <span class="section-number">04</span>
+      <h2>Sunni and Shia Islamic Resources</h2>
+    </div>
+
+    <p>
+      Islamistan aims to make selected Islamic resources
+      accessible to users from different Islamic schools
+      of thought.
+    </p>
+
+    <p>
+      Content may include books, Hadith collections,
+      religious references, prayers and educational
+      material associated with Sunni and Shia traditions.
+    </p>
+
+    <p>
+      Different scholars, schools and communities may
+      have different interpretations and religious
+      practices. The inclusion of a particular resource
+      does not mean that all users or scholars endorse
+      its contents.
+    </p>
+
+    <p>
+      Users should consult qualified religious scholars
+      for personal religious guidance and interpretations.
+    </p>
+  </section>
+
+  <!-- 05 -->
+
+  <section>
+    <div class="section-heading">
+      <span class="section-number">05</span>
+      <h2>Quran Reading and Audio</h2>
+    </div>
+
+    <p>
+      The Quran section may provide Quran text for reading
+      and audio playback for listening to recitations.
+    </p>
+
+    <p>
+      Translations, transliterations, recitations and
+      audio recordings may be provided by their
+      respective sources or content providers.
+    </p>
+
+    <p>
+      We aim to provide reliable Islamic content but
+      do not guarantee that every translation, recording
+      or presentation will be free from errors or differences.
+      Users should verify important religious material
+      through trusted sources.
+    </p>
+  </section>
+
+  <!-- 06 -->
+
+  <section>
+    <div class="section-heading">
+      <span class="section-number">06</span>
+      <h2>Prayer Timings, Qibla and Hijri Calendar</h2>
+    </div>
+
+    <p>
+      Prayer timings, Hijri dates and Qibla information
+      may depend on device location, time zone, calculation
+      methods, device sensors and external data sources.
+    </p>
+
+    <p>
+      Prayer times may differ according to geographical
+      location, calculation conventions and local
+      religious authorities.
+    </p>
+
+    <p>
+      Islamic month beginnings may also vary according
+      to moon sighting and regional religious announcements.
+    </p>
+
+    <p>
+      Qibla accuracy may be affected by device compass
+      calibration, magnetic interference and sensor
+      limitations.
+    </p>
+
+    <p>
+      Users should verify important prayer schedules
+      and religious dates through trusted local sources.
+    </p>
+  </section>
+
+  <!-- 07 -->
+
+  <section>
+    <div class="section-heading">
+      <span class="section-number">07</span>
+      <h2>Location Permission</h2>
+    </div>
+
+    <p>
+      Islamistan may request access to device location
+      to provide location-dependent functionality such
+      as prayer timings and Qibla direction.
+    </p>
+
+    <p>
+      Location permission is controlled through your
+      device settings. You may deny or revoke permission
+      at any time.
+    </p>
+
+    <p>
+      If location permission is unavailable, certain
+      location-based features may be limited or may not
+      function correctly.
+    </p>
+  </section>
+
+  <!-- 08 -->
+
+  <section>
+    <div class="section-heading">
+      <span class="section-number">08</span>
+      <h2>Internet Connectivity</h2>
+    </div>
+
+    <p>
+      The application uses an internet connection to
+      retrieve or update certain information, Islamic
+      resources, audio content and advertisements.
+    </p>
+
+    <p>
+      Some features may not be available without an
+      active internet connection.
+    </p>
+
+    <p>
+      Any internet, mobile data or roaming charges
+      imposed by your service provider are your
+      responsibility.
+    </p>
+  </section>
+
+  <!-- 09 -->
+
+  <section>
+    <div class="section-heading">
+      <span class="section-number">09</span>
+      <h2>Advertisements and Google AdMob</h2>
+    </div>
+
+    <p>
+      Islamistan is an advertisement-supported application.
+      We may display advertisements through Google AdMob
+      and its advertising partners.
+    </p>
+
+    <p>
+      Advertisements may appear in different formats
+      and placements within the application.
+    </p>
+
+    <p>
+      Google and its advertising partners may use permitted
+      information, device identifiers and similar
+      technologies to deliver, measure or personalize
+      advertisements, subject to applicable laws,
+      user choices and their respective privacy policies.
+    </p>
+
+    <p>
+      We do not control all advertisements displayed
+      by third-party advertising providers. The appearance
+      of an advertisement does not represent our
+      endorsement of the advertised product or service.
+    </p>
+
+    <p>
+      Any purchase or interaction with an advertiser
+      is between you and that third party.
+    </p>
+  </section>
+
+  <!-- 10 -->
+
+  <section>
+    <div class="section-heading">
+      <span class="section-number">10</span>
+      <h2>Third-Party Services and Content</h2>
+    </div>
+
+    <p>
+      The application may use third-party services for
+      advertising, content delivery, audio playback,
+      hosting or other functionality.
+    </p>
+
+    <p>
+      Such services are independently operated and
+      may have their own terms, privacy policies
+      and conditions.
+    </p>
+
+    <p>
+      We are not responsible for their independent
+      operations, content or privacy practices.
+    </p>
+  </section>
+
+  <!-- 11 -->
+
+  <section>
+    <div class="section-heading">
+      <span class="section-number">11</span>
+      <h2>Privacy and Data Protection</h2>
+    </div>
+
+    <p>
+      Your use of Islamistan is also subject to our
+      Privacy Policy.
+    </p>
+
+    <p>
+      The Privacy Policy explains the application's
+      information practices, including location-related
+      functionality, internet-connected features and
+      advertising services such as Google AdMob,
+      as applicable.
+    </p>
+
+    <p>
+      The developer is responsible for ensuring that
+      the Privacy Policy, Google Play Data Safety
+      declarations, application permissions and
+      third-party SDK disclosures accurately reflect
+      the application's actual behaviour.
+    </p>
+  </section>
+
+  <!-- 12 -->
+
+  <section>
+    <div class="section-heading">
+      <span class="section-number">12</span>
+      <h2>Intellectual Property and Copyright</h2>
+    </div>
+
+    <p>
+      The application name, branding, design, software
+      and original materials may be protected by
+      intellectual property laws.
+    </p>
+
+    <p>
+      Quran translations, recitations, books, Hadith
+      collections, images and other third-party content
+      may belong to their respective authors, publishers
+      or rights holders.
+    </p>
+
+    <p>
+      Their inclusion in the application does not
+      transfer ownership or grant permission to reproduce,
+      distribute or commercially exploit copyrighted
+      materials.
+    </p>
+  </section>
+
+  <!-- 13 -->
+
+  <section>
+    <div class="section-heading">
+      <span class="section-number">13</span>
+      <h2>Acceptable Use</h2>
+    </div>
+
+    <p>Users agree not to:</p>
+
+    <ul>
+      <li>Use the application for unlawful or harmful purposes.</li>
+      <li>Attempt to damage or disrupt application services.</li>
+      <li>Interfere with security or application functionality.</li>
+      <li>Redistribute copyrighted materials without permission.</li>
+      <li>Harass or target individuals based on religious beliefs.</li>
+      <li>Misrepresent the application's identity or affiliation.</li>
+    </ul>
+  </section>
+
+  <!-- 14 -->
+
+  <section>
+    <div class="section-heading">
+      <span class="section-number">14</span>
+      <h2>Disclaimer of Warranties</h2>
+    </div>
+
+    <p>
+      The application is provided on an "as is" and
+      "as available" basis to the maximum extent
+      permitted by applicable law.
+    </p>
+
+    <p>
+      We do not guarantee uninterrupted availability,
+      complete accuracy or error-free operation of
+      the application, its content, prayer timings,
+      Hijri dates, Qibla information or third-party services.
+    </p>
+  </section>
+
+  <!-- 15 -->
+
+  <section>
+    <div class="section-heading">
+      <span class="section-number">15</span>
+      <h2>Limitation of Liability</h2>
+    </div>
+
+    <p>
+      To the maximum extent permitted by applicable law,
+      we are not responsible for indirect, incidental
+      or consequential damages arising from the use
+      of the application or reliance on its information.
+    </p>
+
+    <p>
+      Nothing in these Terms excludes liability that
+      cannot legally be excluded or limits mandatory
+      consumer protection rights.
+    </p>
+  </section>
+
+  <!-- 16 -->
+
+  <section>
+    <div class="section-heading">
+      <span class="section-number">16</span>
+      <h2>Changes and Updates</h2>
+    </div>
+
+    <p>
+      We may update application features, services,
+      content and these Terms from time to time.
+    </p>
+
+    <p>
+      Updated Terms will be published on this page
+      with a revised effective date. Where required
+      by law, additional notice or consent will be provided.
+    </p>
+  </section>
+
+  <!-- 17 -->
+
+  <section>
+    <div class="section-heading">
+      <span class="section-number">17</span>
+      <h2>Termination</h2>
+    </div>
+
+    <p>
+      You may stop using the application and uninstall
+      it at any time.
+    </p>
+
+    <p>
+      We may restrict or suspend access where reasonably
+      necessary to protect the application, users
+      or third parties, enforce these Terms or comply
+      with applicable law.
+    </p>
+  </section>
+
+  <!-- 18 -->
+
+  <section>
+    <div class="section-heading">
+      <span class="section-number">18</span>
+      <h2>Google Play and Trader Status</h2>
+    </div>
+
+    <p>
+      The developer is responsible for completing
+      applicable Trader or Non-Trader declarations
+      through Google Play Console.
+    </p>
+
+    <p>
+      Where the developer qualifies as a trader under
+      applicable laws and Google Play requirements,
+      the developer must provide accurate information
+      and public contact details as required by Google.
+    </p>
+
+    <p>
+      This Terms of Service document does not itself
+      declare, verify or establish Trader Status.
+      Required declarations and verification must
+      be completed separately through Google Play Console.
+    </p>
+  </section>
+
+  <!-- 19 -->
+
+  <section>
+    <div class="section-heading">
+      <span class="section-number">19</span>
+      <h2>Governing Law and Consumer Rights</h2>
+    </div>
+
+    <p>
+      These Terms are subject to applicable laws
+      governing the developer and the user's use
+      of the application.
+    </p>
+
+    <p>
+      Any dispute will be handled by the competent
+      courts or authorities under applicable law.
+      Mandatory consumer rights remain unaffected.
+    </p>
+  </section>
+
+  <!-- 20 -->
+
+  <section>
+    <div class="section-heading">
+      <span class="section-number">20</span>
+      <h2>Contact and Support</h2>
+    </div>
+
+    <div class="contact-box">
+      <h3>We're Here to Help</h3>
+
+      <p>
+        For questions, concerns or support regarding
+        Islamistan or these Terms of Service,
+        please contact us.
+      </p>
+
+      <p style="margin-top:18px">
+        <strong style="color:#e6d3a3">Application:</strong>
+        Islamistan (اسلامستان)
+      </p>
+
+      <p>
+        <strong style="color:#e6d3a3">Email:</strong>
+        <a href="mailto:zulfiqar.alihunzai05@gmail.com">
+          zulfiqar.alihunzai05@gmail.com
+        </a>
+      </p>
+    </div>
+  </section>
+
+</article>
+</main>
+
+<footer>
+  <div class="footer-symbol">۞</div>
+  <div class="footer-brand">ISLAMISTAN</div>
+  <p>Islamic Knowledge • Resources • Daily Worship</p>
+  <p style="margin-top:12px">
+    © 2026 Islamistan. All Rights Reserved.
+  </p>
+  <p>Terms of Service</p>
+</footer>
+
 </body>
 </html>
